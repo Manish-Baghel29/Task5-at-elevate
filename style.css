@@ -1,0 +1,24 @@
+body{
+    margin: 0;
+    background-color: aquamarine;
+    color: brown;
+}
+
+button{
+    margin-left: 5px;
+    border-radius: 15%;
+    background-color: cornsilk;
+}
+
+button:hover{
+    box-shadow: 1px 1px 3px rgb(216, 111, 6);
+    border: 2px solid lightcoral;
+    background-color: black;
+    color: white;
+}
+
+input{
+    background-color: rgb(78, 75, 75);
+    color: white;
+    border-radius: 10%;
+}
